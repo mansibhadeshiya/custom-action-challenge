@@ -1,7 +1,7 @@
 # Use Ubuntu as the base image
 FROM ubuntu:24.04
 
-#Install required packages
+# Install required packages
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
     bash \
@@ -16,4 +16,4 @@ COPY entrypoint.sh /usr/local/bin/entrypoint.sh
 RUN chmod +x /usr/local/bin/entrypoint.sh
 
 # Set the default command
-ENTRYPOINT ["usr/local/bin/entrypoint.sh"]
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
